@@ -38,6 +38,10 @@ nav a:hover{text-decoration:underline}
 .lang button:focus-visible{outline:3px solid #fff;outline-offset:-3px}
 .open{display:grid;gap:36px;padding-top:clamp(32px,5vw,64px)}
 .role{text-wrap:balance;font-size:clamp(20px,2.3vw,25px);font-weight:600;line-height:1.25;margin-top:12px}
+.quem{display:flex;align-items:center;gap:clamp(16px,2vw,24px)}
+.quem img{flex:none;width:clamp(92px,10.5vw,136px);border-radius:50%;border:3px solid #fff}
+.quem h1{min-width:0}
+.quem+.role{margin-top:20px}
 .lead{margin-top:18px}
 .aberto{margin-top:18px;font-weight:600}
 .links{display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px;margin-top:24px}
@@ -139,7 +143,7 @@ html[data-show=pt] img[data-l=pt],html[data-show=en] img[data-l=en]{display:bloc
 <div class="top"><nav aria-label="Seções / Sections"><a href="#experiencia"><span data-l="pt">Experiência</span><span data-l="en" lang="en">Experience</span></a><a href="#projetos"><span data-l="pt">Projetos</span><span data-l="en" lang="en">Projects</span></a><a href="#pesquisa"><span data-l="pt">Pesquisa</span><span data-l="en" lang="en">Research</span></a><a href="#tecnologias"><span data-l="pt">Tecnologias</span><span data-l="en" lang="en">Skills</span></a><a href="#contato"><span data-l="pt">Contato</span><span data-l="en" lang="en">Contact</span></a></nav>
 <div class="lang" role="group" aria-label="Idioma / Language"><button id="b-pt" type="button" aria-label="PT, Português" aria-pressed="true">PT</button><button id="b-en" type="button" aria-label="EN, English" aria-pressed="false">EN</button></div></div>
 <div class="open"><div class="txt">
-<h1>Arthur Andrade da Silva</h1>
+<div class="quem"><img src="img/arthur.webp" width="400" height="400" fetchpriority="high" alt="Arthur Andrade da Silva"><h1>Arthur Andrade da Silva</h1></div>
 <p class="role" data-l="pt">Desenvolvedor <span class="nb">full-stack</span>: <span class="ib">UI/UX, front-end, back-end,</span> <span class="ib">banco de dados e IA</span></p><p class="role" data-l="en" lang="en"><span class="nb">Full-stack</span> developer: <span class="ib">UI/UX, front end, back end,</span> <span class="ib">databases and AI</span></p>
 <p class="lead" data-l="pt">Estudo Ciência da Computação na UFRGS, com formatura prevista para 2028. Trabalho da interface ao banco de dados, em projetos como um aplicativo em uso por uma casa estudantil e uma plataforma com IA que analisa compras do governo. Na pesquisa, atuo com redes neurais na saúde e computação de alto desempenho.</p><p class="lead" data-l="en" lang="en">I study Computer Science at UFRGS, a federal university in southern Brazil, graduating in 2028. My work goes from interface to database, on projects such as an app in use at a student residence and an AI platform that analyzes government purchasing. My research covers neural networks in healthcare and high-performance computing.</p>
 <p class="aberto" data-l="pt">Porto Alegre · Inglês fluente (C1)</p><p class="aberto" data-l="en" lang="en">Porto Alegre, Brazil (UTC−3) · Fluent English (C1)</p>
