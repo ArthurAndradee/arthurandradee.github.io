@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-show="pt"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arthur Andrade da Silva</title>
+<meta name="description" content="Desenvolvedor de software: backend, dados e IA. Projetos, experiência, pesquisa e prêmios."><link rel="canonical" href="https://arthurandradee.github.io/"><meta property="og:type" content="website"><meta property="og:url" content="https://arthurandradee.github.io/"><meta property="og:image" content="https://arthurandradee.github.io/capa.png"><meta name="twitter:card" content="summary_large_image"><meta property="og:title" content="Arthur Andrade da Silva"><meta property="og:description" content="Desenvolvedor de software: backend, dados e IA. Projetos, experiência, pesquisa e prêmios.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#f1f1f6);--mut:light-dark(#56565f,#a9abbd);--rule:light-dark(#dcdce2,#2b2d42);--blue:light-dark(#1d2bd8,#94a0ff);--field:light-dark(#1d2bd8,#1a25a8);--soft:light-dark(#eff0f5,#171928);--slow:light-dark(#8b8c99,#7d7f95)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding-inline:max(5vw,18px)}
+.in{max-width:1160px;margin-inline:auto}
+section.band{padding-block:clamp(44px,6vw,84px)}
+h1,h2,h3{line-height:1.1;margin:0;text-wrap:balance;letter-spacing:-.015em}
+h1{font-size:clamp(36px,5.4vw,52px);font-weight:800}
+h2{font-size:clamp(28px,3.6vw,38px);font-weight:800;margin-bottom:clamp(20px,3vw,36px)}
+h3{font-size:clamp(22px,2.4vw,28px);font-weight:700}
+p{margin:0;max-width:66ch}
+a{color:var(--blue);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:4px}
+ul{margin:0;padding-left:1.1em;max-width:66ch}
+li{margin-top:8px}
+li::marker{color:var(--blue)}
+img{max-width:100%;height:auto}
+
+.hero{background:var(--field);color:#fff;overflow:hidden}
+.hero a,footer a{color:#fff}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:14px}
+nav{display:flex;gap:0 22px}
+nav a{display:inline-flex;align-items:center;min-height:44px;font-size:15px;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.lang{display:flex;flex:none}
+.lang button{all:unset;box-sizing:border-box;cursor:pointer;min-width:44px;min-height:44px;text-align:center;font-size:15px;font-weight:600;opacity:.8}
+.lang button[aria-pressed=true]{opacity:1;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+.lang button:focus-visible{outline:3px solid #fff;outline-offset:-3px}
+.open{display:grid;gap:36px;padding-top:clamp(32px,5vw,64px)}
+.role{text-wrap:balance;font-size:clamp(20px,2.3vw,25px);font-weight:600;line-height:1.25;margin-top:12px}
+.lead{margin-top:18px}
+.aberto{margin-top:18px;font-weight:600}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px;margin-top:24px}
+.links a:not(.btn){display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:6px;font-weight:700;text-decoration:none}
+.hero .btn,footer .btn{background:#fff;color:#1d2bd8}
+.btn:hover{text-decoration:underline}
+.mail{font-size:15px;overflow-wrap:anywhere;flex-basis:100%}
+.cena{position:relative;height:clamp(230px,56vw,430px)}
+.cena img{position:absolute}
+.cena .m img{left:0;top:0;width:84%;border-radius:8px 8px 0 0;box-shadow:0 18px 40px #0006}
+.cena .c img{right:2%;top:19%;width:29%;border-radius:14px;box-shadow:0 18px 40px #0008;border:4px solid #0d0e18}
+
+.fatos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:26px 32px}
+.fatos b{display:block;font-size:clamp(26px,2.7vw,32px);font-weight:800;line-height:1.1;color:var(--blue);letter-spacing:-.02em}
+.fatos p{margin-top:8px;font-size:16px}
+.soft{background:var(--soft)}
+.proj{display:grid;gap:26px}
+.proj+.proj{margin-top:clamp(52px,7vw,96px)}
+.org,.when,figcaption,.nota{color:var(--mut);font-size:15px}
+.proj .org{margin:8px 0 16px}
+h4{margin:20px 0 0;font-size:17px}
+.tech{margin-top:18px;font-weight:600;font-size:15px}
+figure{margin:0}
+figcaption{margin-top:10px;max-width:66ch}
+.fones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.4vw,16px)}
+.fones img{border-radius:clamp(8px,1.4vw,16px);width:100%}
+.telas{display:grid;gap:14px}
+.telas img,.jogo img{border-radius:8px;border:1px solid var(--rule);width:100%}
+
+.graf{margin-bottom:44px}
+.graf p{margin-top:12px}
+.key{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:15px;margin:22px 0 14px}
+.key i{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:7px;vertical-align:-2px}
+.s{background:var(--slow)}
+.f{background:var(--blue)}
+.g{display:grid;grid-template-columns:92px 1fr;gap:12px;align-items:center;padding:9px 0;border-top:1px solid var(--rule)}
+.g>b{font-size:15px;line-height:1.25;font-weight:600}
+.b{display:flex;align-items:center;gap:9px;font-size:15px;font-variant-numeric:tabular-nums}
+.b+.b{margin-top:3px}
+.b i{height:17px;border-radius:0 4px 4px 0;flex:none}
+.b span{white-space:nowrap}
+.papers{list-style:none;padding:0;max-width:none;display:grid;gap:26px 40px}
+.papers li{margin:0}
+.papers b{display:block;font-size:19px;line-height:1.25;margin-bottom:6px}
+.papers p+p{margin-top:6px}
+
+.job{display:grid;gap:4px 32px;padding:22px 0;border-top:1px solid var(--rule)}
+.job h3{font-size:21px}
+.job .org{margin-top:4px}
+.duas{display:grid;gap:44px}
+.duas h2{margin-bottom:18px}
+dl{margin:0;display:grid;gap:16px}
+dt{font-weight:700}
+dd{margin:2px 0 0;max-width:66ch}
+.nota{margin-top:26px}
+footer{background:var(--field);color:#fff;padding-block:clamp(44px,6vw,72px)}
+footer h2{margin-bottom:12px}
+
+[data-l]{display:none}
+html[data-show=pt] [data-l=pt],html[data-show=en] [data-l=en]{display:revert}
+html[data-show=pt] img[data-l=pt],html[data-show=en] img[data-l=en]{display:block}
+@media(min-width:760px){.job{grid-template-columns:190px 1fr}.papers{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){
+.open{grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);align-items:end;gap:48px}
+.txt{padding-bottom:60px}
+.cena .m img{width:760px;max-width:none}
+.cena .c img{right:0;width:35%;top:16%}
+.proj{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
+.duas{grid-template-columns:1fr 1fr;gap:64px}
+.graf{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}}
+@media(max-width:599px){nav{display:none}.top{justify-content:flex-end}.open{padding-top:12px}}
+</style><noscript><style>.lang{display:none}</style></noscript></head><body>
+<header class="hero band"><div class="in">
+<div class="top"><nav aria-label="Seções / Sections"><a href="#projetos"><span data-l="pt">Projetos</span><span data-l="en" lang="en">Projects</span></a><a href="#experiencia"><span data-l="pt">Experiência</span><span data-l="en" lang="en">Experience</span></a><a href="#pesquisa"><span data-l="pt">Pesquisa</span><span data-l="en" lang="en">Research</span></a><a href="#tecnologias"><span data-l="pt">Tecnologias</span><span data-l="en" lang="en">Skills</span></a><a href="#contato"><span data-l="pt">Contato</span><span data-l="en" lang="en">Contact</span></a></nav>
+<div class="lang" role="group" aria-label="Idioma / Language"><button id="b-pt" type="button" aria-label="PT, Português" aria-pressed="true">PT</button><button id="b-en" type="button" aria-label="EN, English" aria-pressed="false">EN</button></div></div>
+<div class="open"><div class="txt">
+<h1>Arthur Andrade da Silva</h1>
+<p class="role" data-l="pt">Desenvolvedor de software: backend, dados e IA</p><p class="role" data-l="en" lang="en">Software developer: backend, data and AI</p>
+<p class="lead" data-l="pt">Trabalho no backend da Minerva.IA, plataforma que analisa licitações públicas, e criei um aplicativo em uso por uma casa estudantil. Estudo Ciência da Computação na UFRGS, com formatura prevista para 2028, e pesquiso computação de alto desempenho e IA.</p><p class="lead" data-l="en" lang="en">I work on the backend of Minerva.IA, a platform that analyzes public tenders, and I built an app used by a student residence. I study Computer Science at the Federal University of Rio Grande do Sul (UFRGS), graduating in 2028, and do research in high-performance computing and AI.</p>
+<p class="aberto" data-l="pt">Aberto a estágio, vagas CLT ou PJ e projetos. Porto Alegre, inglês fluente (C1).</p><p class="aberto" data-l="en" lang="en">Open to internships, full-time and contract roles, and projects. Porto Alegre, Brazil (UTC−3), fluent English (C1).</p>
+<p class="links"><a class="btn" href="mailto:arthurandrad.23@gmail.com"><span data-l="pt">Enviar e-mail</span><span data-l="en" lang="en">Email me</span></a><span data-l="pt"><a href="https://arthurandradee.github.io/curriculo-pt.pdf" target="_blank" rel="noopener">Currículo (PDF)</a></span><span data-l="en" lang="en"><a href="https://arthurandradee.github.io/curriculo-en.pdf" target="_blank" rel="noopener">Résumé (PDF)</a></span><a href="https://github.com/arthurandradee" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/arthuandrad" target="_blank" rel="noopener">LinkedIn</a><span class="mail">arthurandrad.23@gmail.com</span></p>
+</div>
+<div class="cena"><span class="m"><img data-l="pt" src="img/minerva-resultado.webp" width="1200" height="820" alt="Tela da Minerva.IA com o resultado de uma análise, dados fictícios"><img data-l="en" src="img/minerva-resultado.webp" width="1200" height="820" alt="Minerva.IA screen showing the result of an analysis, fictional data"></span>
+<span class="c"><img data-l="pt" src="img/ceupa-inicio.webp" width="520" height="1067" alt="Tela inicial do CeupaApp, dados fictícios"><img data-l="en" src="img/ceupa-inicio.webp" width="520" height="1067" alt="CeupaApp home screen, fictional data"></span></div>
+</div></div></header>
+<main>
+<section class="band" aria-label="Destaques / Highlights" style="padding-bottom:0"><div class="in fatos">
+<div><b><span data-l="pt">5 h → 17 min</span><span data-l="en" lang="en">5 h → 17 min</span></b><p data-l="pt">Carga de 32,8 milhões de propostas no PostgreSQL. A primeira tentativa passou de 5 horas sem terminar; achei a causa e refiz o processo.</p><p data-l="en" lang="en">Loading 32.8 million bids into PostgreSQL. The first attempt ran past 5 hours without finishing; I found the cause and reworked the process.</p></div><div><b><span data-l="pt">1 app em uso</span><span data-l="en" lang="en">1 app in use</span></b><p data-l="pt">Aplicativo de uma casa estudantil, do banco de dados à tela. Sou o único desenvolvedor.</p><p data-l="en" lang="en">An app for a student residence, built end to end. I’m the sole developer.</p></div><div><b><span data-l="pt">5 trabalhos</span><span data-l="en" lang="en">5 papers</span></b><p data-l="pt">Trabalhos científicos, quatro como primeiro autor. Um ficou entre os melhores do SSCAD 2026, simpósio de computação de alto desempenho.</p><p data-l="en" lang="en">Research papers, four as first author. One was among the best at SSCAD 2026, Brazil’s high-performance computing symposium.</p></div><div><b><span data-l="pt">Top 50 de 48 mil</span><span data-l="en" lang="en">Top 50 of 48,000</span></b><p data-l="pt">Finalista do Programa de Estágio iFood GenAI 2027.</p><p data-l="en" lang="en">Finalist in the 2027 GenAI internship program at iFood, a Brazilian food delivery company.</p></div></div></section>
+<section class="band" id="projetos"><div class="in"><h2><span data-l="pt">Projetos</span><span data-l="en" lang="en">Projects</span></h2>
+<article class="proj"><div>
+<h3>Minerva.IA</h3>
+<p class="org" data-l="pt">Backend, dados e IA · TechBiz Forense Digital, time de quatro pessoas · em desenvolvimento</p><p class="org" data-l="en" lang="en">Backend, data and AI · TechBiz Forense Digital, team of four · in development</p>
+<p data-l="pt">Plataforma que cruza dados públicos de licitações, aponta indícios para uma pessoa avaliar e gera o relatório com a fonte de cada dado. Cuido das fontes, das cargas e do banco de dados, e desenvolvi o assistente de perguntas.</p><p data-l="en" lang="en">Platform that cross-checks public tender data, flags items for human review and generates a report citing the source of every data point. I own the data sources, ingestion and database, and I built the Q&amp;A assistant.</p>
+<h4><span data-l="pt">Decisões técnicas</span><span data-l="en" lang="en">Technical decisions</span></h4>
+<ul><li><span data-l="pt"><b>O modelo não escreve a resposta.</b> Ele classifica a pergunta e, em consultas livres, propõe um SQL de leitura que o código valida antes de rodar. O texto final é montado pelo código, com os dados do banco. Fica menos natural, mas dá para conferir.</span><span data-l="en" lang="en"><b>The model does not write the answer.</b> It classifies the question and, for open-ended queries, proposes read-only SQL that code validates before running. Code builds the final text from database results. It reads less naturally, but it can be checked.</span></li><li><span data-l="pt"><b>Carga em massa mais rápida.</b> O banco conferia as chaves estrangeiras linha a linha, e isso virava leitura aleatória no disco. Passei a remover as chaves, carregar tudo e recriá-las no fim, validadas em conjunto, na mesma transação. A carga completa fecha em 61 minutos.</span><span data-l="en" lang="en"><b>Faster bulk loading.</b> The database was checking foreign keys row by row, which became random disk reads. I now drop the keys, load everything and recreate them at the end, validated in bulk, in the same transaction. The full load completes in 61 minutes.</span></li><li><span data-l="pt"><b>Atualização sem tirar a base do ar.</b> Cada fonte é carregada em um esquema temporário, que substitui o anterior em uma única transação. Se a carga falha, os dados anteriores continuam valendo.</span><span data-l="en" lang="en"><b>Updates without taking the data down.</b> Each source loads into a temporary schema that replaces the previous one in a single transaction. If the load fails, the previous data stays in place.</span></li><li><span data-l="pt"><b>Qualidade medida.</b> O classificador acertou 202 de 211 perguntas de teste, separadas das usadas no desenvolvimento.</span><span data-l="en" lang="en"><b>Measured quality.</b> The classifier got 202 of 211 test questions right, kept separate from the ones used in development.</span></li></ul>
+<p class="tech">Python · FastAPI · PostgreSQL · SQL · Docker · <span data-l="pt">LLM local (Ollama)</span><span data-l="en" lang="en">local LLM (Ollama)</span> · pytest</p>
+</div><figure class="telas"><img data-l="pt" src="img/minerva-resultado.webp" width="1200" height="820" loading="lazy" alt="Resultado na Minerva: 120 verificações, 6 com indício, e a lista do que foi encontrado com a fonte"><img data-l="en" src="img/minerva-resultado.webp" width="1200" height="820" loading="lazy" alt="Result in Minerva: 120 checks, 6 with signs to review, and the list of findings with their sources"><img data-l="pt" src="img/minerva-relatorio.webp" width="1200" height="820" loading="lazy" alt="Relatório técnico preliminar gerado pela Minerva"><img data-l="en" src="img/minerva-relatorio.webp" width="1200" height="820" loading="lazy" alt="Preliminary technical report generated by Minerva">
+<figcaption><span data-l="pt">Resultado da análise e relatório técnico. Telas reais, com empresas e licitações fictícias.</span><span data-l="en" lang="en">Analysis result and technical report. Real screens (in Portuguese), with fictional companies and tenders.</span></figcaption></figure></article>
+
+<article class="proj"><div>
+<h3>CeupaApp</h3>
+<p class="org" data-l="pt">Full-stack e mobile · único desenvolvedor · desde 2026</p><p class="org" data-l="en" lang="en">Full-stack and mobile · sole developer · since 2026</p>
+<p data-l="pt">Aplicativo da casa estudantil CEUPA: chamados de manutenção com foto, escala de tarefas, reservas, documentos e avisos. Em uso na primeira casa, com 24 contas em novembro de 2026. A versão para várias casas está pronta para lançamento e deve atender cerca de 70 moradores.</p><p data-l="en" lang="en">App for the CEUPA student residence: maintenance tickets with photos, chore schedule, bookings, documents and notices. In use at the first house, with 24 accounts in November 2026. The multi-house version is ready to launch and should serve about 70 residents.</p>
+<h4><span data-l="pt">Decisões técnicas</span><span data-l="en" lang="en">Technical decisions</span></h4>
+<ul><li><span data-l="pt"><b>Tarefas agendadas em hospedagem gratuita.</b> O servidor dormia e perdia o fechamento semanal. Hoje ele recupera o que ficou pendente ao acordar, e uma trava com expiração no banco evita execuções simultâneas; se uma cai no meio, outra retoma.</span><span data-l="en" lang="en"><b>Scheduled jobs on free hosting.</b> The server would sleep and miss the weekly close-out job. It now catches up on pending jobs when it wakes, and an expiring database lock prevents concurrent runs; if one crashes, another takes over.</span></li><li><span data-l="pt"><b>Reserva dupla bloqueada.</b> O próprio banco recusa a segunda reserva da mesma vaga, com atualização condicional e índice único. Há teste com requisições simultâneas.</span><span data-l="en" lang="en"><b>No double booking.</b> The database itself rejects a second booking for the same slot, through conditional updates and a unique index. This is tested with simultaneous requests.</span></li><li><span data-l="pt"><b>Várias casas e papéis.</b> Os dados são separados por casa, e a permissão é lida do banco a cada requisição.</span><span data-l="en" lang="en"><b>Multiple houses and roles.</b> Data is isolated by house, and permissions are read from the database on every request.</span></li></ul>
+<p style="margin-top:14px" data-l="pt">São 120 rotas de API e 118 testes automatizados no backend.</p><p style="margin-top:14px" data-l="en" lang="en">It has 120 API routes and 118 automated backend tests.</p>
+<p class="tech">Flutter · Node.js · Express · MongoDB · Firebase</p>
+</div><figure><div class="fones"><img data-l="pt" src="img/ceupa-inicio.webp" width="520" height="1067" loading="lazy" alt="Tela inicial: aviso de reunião e resumo da semana do morador"><img data-l="en" src="img/ceupa-inicio.webp" width="520" height="1067" loading="lazy" alt="Home screen: meeting notice and the resident’s week"><img data-l="pt" src="img/ceupa-chamados.webp" width="520" height="1067" loading="lazy" alt="Chamados de manutenção vistos pelo morador"><img data-l="en" src="img/ceupa-chamados.webp" width="520" height="1067" loading="lazy" alt="Maintenance tickets as seen by a resident"><img data-l="pt" src="img/ceupa-coordenacao.webp" width="520" height="1067" loading="lazy" alt="Os mesmos chamados vistos pela coordenação, que muda a situação"><img data-l="en" src="img/ceupa-coordenacao.webp" width="520" height="1067" loading="lazy" alt="The same tickets as seen by a coordinator, who changes their status"></div>
+<figcaption><span data-l="pt">Início, chamados do morador e visão da coordenação, na versão para várias casas. Telas reais, com dados fictícios.</span><span data-l="en" lang="en">Home, a resident’s tickets and the coordinator’s view, in the multi-house version. Real screens (in Portuguese), fictional data.</span></figcaption></figure></article>
+
+<article class="proj"><div>
+<h3>Quack</h3>
+<p class="org" data-l="pt">C++ e computação gráfica · em dupla, na UFRGS · 2026</p><p class="org" data-l="en" lang="en">C++ and computer graphics · pair project at UFRGS · 2026</p>
+<p data-l="pt">Jogo de tiro em primeira pessoa inspirado em Quake. Fiz a câmera em primeira pessoa, o carregamento dos modelos 3D, os tiros, a primeira versão da inteligência dos inimigos e a organização das colisões.</p><p data-l="en" lang="en">First-person shooter inspired by Quake. I built the first-person camera, 3D model loading, shooting, the first version of the enemy AI and the collision structure.</p>
+<p class="tech">C++ · OpenGL · GLSL · CMake</p>
+<p style="margin-top:10px"><a href="https://github.com/ArthurAndradee/cgvis-trabalho-final" target="_blank" rel="noopener"><span data-l="pt">Ver o código</span><span data-l="en" lang="en">See the code</span></a></p>
+</div><figure class="jogo"><img data-l="pt" src="img/quack.webp" width="1200" height="460" loading="lazy" alt="Cena do jogo Quack: armas em primeira pessoa e inimigos em um cenário 3D"><img data-l="en" src="img/quack.webp" width="1200" height="460" loading="lazy" alt="Quack gameplay: first-person weapons and enemies in a 3D level">
+<figcaption><span data-l="pt">Cena do jogo. O mapa e os modelos 3D são de terceiros, para uso educacional.</span><span data-l="en" lang="en">Gameplay. The map and 3D models are third-party, for educational use.</span></figcaption></figure></article>
+</div></section>
+<section class="band soft" id="experiencia"><div class="in"><h2><span data-l="pt">Experiência</span><span data-l="en" lang="en">Experience</span></h2>
+<article class="job"><p class="when"><span data-l="pt">ago 2026 – hoje</span><span data-l="en" lang="en">Aug 2026 – present</span></p><div><h3><span data-l="pt">Desenvolvedor de projetos em IA e dados</span><span data-l="en" lang="en">Software developer, AI and data</span></h3><p class="org">TechBiz Forense Digital · <span data-l="pt">remoto</span><span data-l="en" lang="en">remote</span></p><ul><li><span data-l="pt">Desenvolvi as cargas de dados públicos, a estrutura do banco e o assistente de perguntas da Minerva.IA.</span><span data-l="en" lang="en">Built the public data ingestion, the database structure and the Q&amp;A assistant for Minerva.IA.</span></li><li><span data-l="pt">Defini como medir a qualidade do assistente, com perguntas de teste e tentativas de fazê-lo errar.</span><span data-l="en" lang="en">Defined how the assistant’s quality is measured, with test questions and adversarial prompts.</span></li></ul></div></article>
+<article class="job"><p class="when"><span data-l="pt">set 2025 – hoje</span><span data-l="en" lang="en">Sep 2025 – present</span></p><div><h3><span data-l="pt">Bolsista de iniciação científica, HPC e IA</span><span data-l="en" lang="en">Undergraduate researcher, HPC and AI</span></h3><p class="org">GPPD, <span data-l="pt">grupo de processamento paralelo e distribuído da UFRGS, em parceria com a Petrobras</span><span data-l="en" lang="en">parallel and distributed processing group at UFRGS, in partnership with Petrobras</span></p><ul><li><span data-l="pt">Automatizo e analiso experimentos em clusters com até 16 GPUs e estudo IA explicável em saúde.</span><span data-l="en" lang="en">I automate and analyze experiments on clusters with up to 16 GPUs and study explainable AI in health.</span></li></ul></div></article>
+<article class="job"><p class="when"><span data-l="pt">mar 2025 – mar 2026</span><span data-l="en" lang="en">Mar 2025 – Mar 2026</span></p><div><h3><span data-l="pt">Bolsista de iniciação científica, RECOACOMP</span><span data-l="en" lang="en">Undergraduate researcher and developer, RECOACOMP</span></h3><p class="org">SEAD, UFRGS · <span data-l="pt">remoto</span><span data-l="en" lang="en">remote</span></p><ul><li><span data-l="pt">Projetei o banco de dados e desenvolvi telas de competências, atividades e relatórios, em PHP, Node.js e MySQL. A plataforma recomenda materiais de estudo.</span><span data-l="en" lang="en">Designed the database and built the skills, activities and reports screens, in PHP, Node.js and MySQL. The platform recommends study materials.</span></li></ul></div></article>
+<article class="job"><p class="when"><span data-l="pt">dez 2024 – ago 2026</span><span data-l="en" lang="en">Dec 2024 – Aug 2026</span></p><div><h3><span data-l="pt">Diretor de relações públicas</span><span data-l="en" lang="en">Public relations director</span></h3><p class="org">IDE Jr., <span data-l="pt">empresa júnior de computação da UFRGS</span><span data-l="en" lang="en">student-run software company at UFRGS</span></p><ul><li><span data-l="pt">Comecei em vendas, com prospecção, propostas e negociação de contratos de software; em outubro de 2025 assumi a diretoria.</span><span data-l="en" lang="en">Started in sales, handling prospecting, proposals and software contract negotiations; became director in October 2025.</span></li><li><span data-l="pt">Idealizei e organizei uma maratona de programação universitária, com 41 pessoas entre participantes e organização.</span><span data-l="en" lang="en">Conceived and organized a university programming contest with 41 people, including organizers.</span></li></ul></div></article>
+<article class="job"><p class="when"><span data-l="pt">dez 2024 – jan 2026</span><span data-l="en" lang="en">Dec 2024 – Jan 2026</span></p><div><h3><span data-l="pt">Tesoureiro geral e presidente do conselho fiscal</span><span data-l="en" lang="en">Treasurer and chair of the audit committee</span></h3><p class="org">CEUPA, <span data-l="pt">casa estudantil</span><span data-l="en" lang="en">student residence</span></p><ul><li><span data-l="pt">Finanças de três casas, com cerca de 60 moradores. O fundo de reserva de uma delas ficou cinco vezes maior em seis meses.</span><span data-l="en" lang="en">Finances for three houses with about 60 residents. One house’s cash reserves grew fivefold in six months.</span></li></ul></div></article>
+<article class="job"><p class="when"><span data-l="pt">ago – dez 2024</span><span data-l="en" lang="en">Aug – Dec 2024</span></p><div><h3><span data-l="pt">Estagiário de desenvolvimento full-stack</span><span data-l="en" lang="en">Full-stack development intern</span></h3><p class="org">Ekobrazil Inteligência Ecológica</p><ul><li><span data-l="pt">Manutenção dos sistemas web da empresa: front-end, back-end e banco de dados, em PHP e MySQL.</span><span data-l="en" lang="en">Maintained the company’s web systems: front end, back end and database, in PHP and MySQL.</span></li></ul></div></article>
+</div></section>
+
+<section class="band" id="pesquisa"><div class="in"><h2><span data-l="pt">Pesquisa</span><span data-l="en" lang="en">Research</span></h2>
+<div class="graf"><div><h3><span data-l="pt">Rede lenta desperdiça GPU</span><span data-l="en" lang="en">A slow network wastes GPUs</span></h3>
+<p data-l="pt">Medi uma aplicação sísmica em até 16 GPUs e comparei com a previsão de um simulador. Ele fica a até 13% do medido a 10 e 25 Gbit/s, mas subestima o desempenho em 40% a 50% a 1 Gbit/s com mais de uma máquina.</p><p data-l="en" lang="en">I measured a seismic application on up to 16 GPUs and compared it with a simulator’s prediction. The simulator is within 13% at 10 and 25 Gbit/s but underestimates performance by 40% to 50% at 1 Gbit/s with more than one machine.</p>
+<p data-l="pt">Primeiro autor. Selecionado entre os melhores trabalhos do SSCAD 2026 e convidado para uma versão estendida em periódico. <a href="https://doi.org/10.5753/sscad.2026.34996" target="_blank" rel="noopener">Ler o artigo</a></p><p data-l="en" lang="en">First author. Selected among the best papers at SSCAD 2026 and invited for an extended journal version. <a href="https://doi.org/10.5753/sscad.2026.34996" target="_blank" rel="noopener">Read the paper</a></p></div>
+<figure><div class="key"><span><i class="s"></i>1 Gbit/s</span><span><i class="f"></i>10 Gbit/s</span></div>
+<div class="g"><b><span data-l="pt">1 máquina</span><span data-l="en" lang="en">1 machine</span></b><div><div class="b"><i class="s" style="width:18.3%"></i><span>68 s</span></div><div class="b"><i class="f" style="width:17.8%"></i><span>66 s</span></div></div></div><div class="g"><b><span data-l="pt">2 máquinas</span><span data-l="en" lang="en">2 machines</span></b><div><div class="b"><i class="s" style="width:26.9%"></i><span>100 s</span></div><div class="b"><i class="f" style="width:16.1%"></i><span>60 s</span></div></div></div><div class="g"><b><span data-l="pt">3 máquinas</span><span data-l="en" lang="en">3 machines</span></b><div><div class="b"><i class="s" style="width:64.6%"></i><span>240 s</span></div><div class="b"><i class="f" style="width:30.7%"></i><span>114 s</span></div></div></div><div class="g"><b><span data-l="pt">4 máquinas</span><span data-l="en" lang="en">4 machines</span></b><div><div class="b"><i class="s" style="width:78.0%"></i><span>290 s</span></div><div class="b"><i class="f" style="width:32.3%"></i><span>120 s</span></div></div></div>
+<figcaption><span data-l="pt">Tempo de execução em segundos, com 4 GPUs por máquina. Compare as duas redes em cada linha: o problema simulado muda de tamanho entre as linhas. Acima de 10 Gbit/s quase não houve ganho. Fonte: seção 5.2 do artigo.</span><span data-l="en" lang="en">Run time in seconds, with 4 GPUs per machine. Compare the two networks within each row: the simulated problem changes size between rows. Beyond 10 Gbit/s there was almost no gain. Source: section 5.2 of the paper.</span></figcaption></figure></div>
+<ul class="papers">
+<li><b><span data-l="pt">A IA acerta pelos motivos certos?</span><span data-l="en" lang="en">Is the AI right for the right reasons?</span></b><p data-l="pt">Comparei o desempenho de modelos que detectam retinopatia diabética com o que eles destacam na imagem. Os resultados indicam que avaliar com uma só técnica pode levar à conclusão errada.</p><p data-l="en" lang="en">I compared how well models detect diabetic retinopathy with what they highlight in the image. The results suggest that relying on a single technique can lead to the wrong conclusion.</p><p><span data-l="pt">Primeiro autor</span><span data-l="en" lang="en">First author</span> · <a href="https://doi.org/10.5753/eramiars.2026.35855" target="_blank" rel="noopener">ERAMIA-RS 2026</a><span data-l="pt">, escola regional</span><span data-l="en" lang="en">, regional conference</span></p></li>
+<li><b><span data-l="pt">Medir antes de otimizar a leitura de dados</span><span data-l="en" lang="en">Measure before optimizing data loading</span></b><p data-l="pt">Testei três otimizações de leitura no treino de três redes neurais. A melhor ganhou cerca de 4%, e em uma das redes o tempo chegou a piorar.</p><p data-l="en" lang="en">I tested three data-loading optimizations while training three neural networks. The best gained about 4%, and for one of the networks run time got worse.</p><p><span data-l="pt">Primeiro autor</span><span data-l="en" lang="en">First author</span> · <a href="https://doi.org/10.5753/eradrs.2026.20562" target="_blank" rel="noopener">ERAD-RS 2026</a><span data-l="pt">, escola regional</span><span data-l="en" lang="en">, regional conference</span></p></li>
+<li><b><span data-l="pt">Imagem e dados clínicos na decisão de encaminhar</span><span data-l="en" lang="en">Images and clinical data for referral decisions</span></b><p data-l="pt">Modelo multimodal e explicável para retinopatia diabética, publicado em congresso internacional da IEEE.</p><p data-l="en" lang="en">Explainable multimodal model for diabetic retinopathy, published at an international IEEE conference.</p><p><span data-l="pt">Segundo autor</span><span data-l="en" lang="en">Second author</span> · <a href="https://doi.org/10.1109/cbms69103.2026.00228" target="_blank" rel="noopener">IEEE CBMS 2026</a></p></li>
+<li><b><span data-l="pt">Efeito do pré-processamento na explicação do modelo</span><span data-l="en" lang="en">How preprocessing affects model explanations</span></b><p data-l="pt">Pôster sobre desempenho e interpretabilidade de redes neurais em retinopatia diabética, apresentado em Belo Horizonte.</p><p data-l="en" lang="en">Poster on the performance and interpretability of neural networks for diabetic retinopathy, presented in Belo Horizonte.</p><p><span data-l="pt">Primeiro autor</span><span data-l="en" lang="en">First author</span> · <span data-l="pt">IV Simpósio CI-IA Saúde 2026</span><span data-l="en" lang="en">4th CI-IA Saúde Symposium 2026</span></p></li>
+</ul></div></section>
+
+<section class="band soft"><div class="in duas"><div><h2><span data-l="pt">Prêmios</span><span data-l="en" lang="en">Awards</span></h2>
+<ul><li><span data-l="pt"><b>Entre os melhores trabalhos do SSCAD 2026,</b> simpósio brasileiro de computação de alto desempenho</span><span data-l="en" lang="en"><b>Among the best papers at SSCAD 2026,</b> the Brazilian symposium on high-performance computing</span></li><li><span data-l="pt"><b>TCCLS Student Travel Award,</b> IEEE Computer Society, CBMS 2026</span><span data-l="en" lang="en"><b>TCCLS Student Travel Award,</b> IEEE Computer Society, CBMS 2026</span></li><li><span data-l="pt"><b>2º lugar na Maratona Colab do SBSC 2026,</b> em equipe de cinco, com o projeto que deu origem à Minerva.IA</span><span data-l="en" lang="en"><b>2nd place, SBSC 2026 Colab Marathon,</b> team of five, with the project that later became Minerva.IA</span></li><li><span data-l="pt"><b>4º lugar no Code Challenge do ERAMIA 2025,</b> em trio</span><span data-l="en" lang="en"><b>4th place, ERAMIA 2025 Code Challenge,</b> team of three</span></li><li><span data-l="pt"><b>Menção honrosa na OBMEP,</b> olimpíada de matemática das escolas públicas</span><span data-l="en" lang="en"><b>Honorable mention, OBMEP,</b> Brazil’s public school math olympiad</span></li></ul></div>
+<div><h2><span data-l="pt">Formação</span><span data-l="en" lang="en">Education</span></h2>
+<dl><div><dt><span data-l="pt">Ciência da Computação, UFRGS</span><span data-l="en" lang="en">BSc in Computer Science, UFRGS</span></dt><dd><span data-l="pt">Bacharelado, de 2024 a 2028 (previsto)</span><span data-l="en" lang="en">2024 to 2028 (expected)</span></dd></div>
+<div><dt><span data-l="pt">Cursos</span><span data-l="en" lang="en">Courses</span></dt><dd><span data-l="pt">Red Hat: administração de sistemas Linux (RH124) e contêineres com OpenShift (DO180). Oracle Academy: Java. Cisco: redes e cibersegurança.</span><span data-l="en" lang="en">Red Hat: Linux system administration (RH124) and containers with OpenShift (DO180). Oracle Academy: Java. Cisco: networking and cybersecurity.</span></dd></div>
+<div><dt><span data-l="pt">Idiomas</span><span data-l="en" lang="en">Languages</span></dt><dd><span data-l="pt">Português nativo, inglês fluente (C1, EF SET) e alemão básico</span><span data-l="en" lang="en">Native Portuguese, fluent English (C1, EF SET) and basic German</span></dd></div></dl></div></div></section>
+
+<section class="band" id="tecnologias"><div class="in"><h2><span data-l="pt">Tecnologias</span><span data-l="en" lang="en">Skills</span></h2>
+<dl class="fatos"><div><dt>Backend</dt><dd><span data-l="pt">Python e FastAPI na Minerva.IA; Node.js e Express no CeupaApp; PHP e Node.js no RECOACOMP. APIs REST e testes automatizados.</span><span data-l="en" lang="en">Python and FastAPI in Minerva.IA; Node.js and Express in CeupaApp; PHP and Node.js in RECOACOMP. REST APIs and automated tests.</span></dd></div>
+<div><dt><span data-l="pt">Dados</span><span data-l="en" lang="en">Data</span></dt><dd><span data-l="pt">PostgreSQL e SQL na Minerva.IA; MongoDB no CeupaApp; MySQL no RECOACOMP. Cargas, modelagem e coleta de dados na web.</span><span data-l="en" lang="en">PostgreSQL and SQL in Minerva.IA; MongoDB in CeupaApp; MySQL in RECOACOMP. Ingestion, modeling and web scraping.</span></dd></div>
+<div><dt><span data-l="pt">IA</span><span data-l="en" lang="en">AI</span></dt><dd><span data-l="pt">LLM local (Ollama) e avaliação de respostas na Minerva.IA; TensorFlow e PyTorch na pesquisa.</span><span data-l="en" lang="en">Local LLM (Ollama) and answer evaluation in Minerva.IA; TensorFlow and PyTorch in research.</span></dd></div>
+<div><dt>Mobile</dt><dd><span data-l="pt">Flutter no CeupaApp, com notificações e envio de fotos.</span><span data-l="en" lang="en">Flutter in CeupaApp, with push notifications and photo upload.</span></dd></div>
+<div><dt><span data-l="pt">Infraestrutura</span><span data-l="en" lang="en">Infrastructure</span></dt><dd><span data-l="pt">Linux, Docker e Git; SLURM e clusters com GPU na pesquisa.</span><span data-l="en" lang="en">Linux, Docker and Git; SLURM and GPU clusters in research.</span></dd></div>
+<div><dt><span data-l="pt">Também já usei</span><span data-l="en" lang="en">Also used</span></dt><dd>C, C++, Java, TypeScript, React, Angular, Django, RAG, scikit-learn</dd></div></dl>
+<p class="nota" data-l="pt">Uso assistentes de IA para escrever parte do código. As decisões, a revisão e os testes ficam comigo.</p><p class="nota" data-l="en" lang="en">I use AI assistants to write part of the code. Decisions, review and testing stay with me.</p>
+</div></section>
+</main>
+<footer class="band" id="contato"><div class="in"><h2><span data-l="pt">Contato</span><span data-l="en" lang="en">Contact</span></h2>
+<p data-l="pt">Para uma vaga, um projeto ou uma conversa sobre qualquer trabalho desta página, me escreva. Respondo em português ou inglês.</p><p data-l="en" lang="en">For a role, a project or a conversation about any of the work on this page, get in touch. I reply in English or Portuguese.</p>
+<p class="links"><a class="btn" href="mailto:arthurandrad.23@gmail.com"><span data-l="pt">Enviar e-mail</span><span data-l="en" lang="en">Email me</span></a><span data-l="pt"><a href="https://arthurandradee.github.io/curriculo-pt.pdf" target="_blank" rel="noopener">Currículo (PDF)</a></span><span data-l="en" lang="en"><a href="https://arthurandradee.github.io/curriculo-en.pdf" target="_blank" rel="noopener">Résumé (PDF)</a></span><a href="https://github.com/arthurandradee" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/arthuandrad" target="_blank" rel="noopener">LinkedIn</a><span class="mail">arthurandrad.23@gmail.com</span></p></div></footer>
+<script>{const r=document.documentElement,B={pt:document.getElementById('b-pt'),en:document.getElementById('b-en')};
+const set=l=>{r.dataset.show=l;r.lang=l==='pt'?'pt-BR':'en';for(const k in B)B[k].setAttribute('aria-pressed',k===l)};
+const save=l=>{try{localStorage.setItem('idioma',l)}catch(e){}};
+const saved=()=>{try{return localStorage.getItem('idioma')}catch(e){return null}};
+const ok=x=>x==='pt'||x==='en',h=()=>location.hash.slice(1);
+const pick=l=>{set(l);save(l);try{history.replaceState(null,'','#'+l)}catch(e){}};
+set(ok(h())?h():ok(saved())?saved():(navigator.language||'pt').toLowerCase().startsWith('pt')?'pt':'en');
+B.pt.onclick=()=>pick('pt');B.en.onclick=()=>pick('en');
+addEventListener('hashchange',()=>{if(ok(h())){set(h());save(h())}});}</script></body></html>
