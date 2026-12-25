@@ -66,7 +66,7 @@ figcaption{margin-top:10px;max-width:66ch}
 .fones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.4vw,16px)}
 .fones img{border-radius:clamp(8px,1.4vw,16px);width:100%}
 @media(max-width:599px){.fones{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-right:-18px;padding-right:18px}.fones img{flex:0 0 58%;width:58%;scroll-snap-align:start}}
-.telas{display:grid;gap:14px}
+.telas{display:grid;gap:14px}.conversa{margin-top:26px}
 .telas img{border-radius:8px;border:1px solid var(--rule);width:100%}
 
 .estudo+.estudo,.papers{margin-top:clamp(48px,6vw,76px)}
@@ -174,8 +174,10 @@ html[data-show=pt] img[data-l=pt],html[data-show=en] img[data-l=en]{display:bloc
 <article class="proj"><div>
 <h3>Minerva.IA</h3>
 <p class="org" data-l="pt">Full-stack, dados e IA · TechBiz Forense Digital · time de quatro pessoas · em desenvolvimento</p><p class="org" data-l="en" lang="en">Full-stack, data and AI · TechBiz Forense Digital · team of four · in development</p>
-<p data-l="pt">Licitação é a disputa que o governo abre para comprar algo. A Minerva cruza os dados públicos dessas compras, aponta o que alguém deve conferir e gera um relatório com as fontes. Fiz a base do front-end e o assistente.</p><p data-l="en" lang="en">When a government buys something, companies compete in a tender. Minerva cross-checks the public data on those purchases, flags what a person should review and generates a report with its sources. I built the base of the front end and the assistant.</p>
+<p data-l="pt">Licitação é a disputa que o governo abre para comprar algo. A Minerva cruza os dados públicos dessas compras, aponta o que alguém deve conferir e gera um relatório com as fontes. Fiz a base do front-end.</p><p data-l="en" lang="en">When a government buys something, companies compete in a tender. Minerva cross-checks the public data on those purchases, flags what a person should review and generates a report with its sources. I built the base of the front end.</p>
 <p class="tech">Angular · TypeScript · Python · FastAPI · PostgreSQL · Docker</p>
+<figure class="telas conversa"><img data-l="pt" src="img/minerva-assistente.webp" width="1132" height="1064" loading="lazy" alt="Conversa com o assistente: a pessoa pede as empresas sancionadas que venceram licitações em 2024 e ele responde com uma tabela, a fonte numerada e o aviso de que são indícios, não prova"><img data-l="en" src="img/minerva-assistente.webp" width="1132" height="1064" loading="lazy" alt="Chat with the assistant: someone asks which sanctioned companies won tenders in 2024 and it answers with a table, a numbered source and a note that these are leads, not proof">
+<figcaption><span data-l="pt">O assistente, que eu fiz: uma pergunta vira seis consultas ao banco, com a fonte. Empresas e valores fictícios.</span><span data-l="en" lang="en">The assistant, which I built: one question becomes six database queries, with the source. In Portuguese, with fictional companies and amounts.</span></figcaption></figure>
 </div><figure class="telas"><img data-l="pt" src="img/minerva-analise.webp" width="1100" height="881" loading="lazy" alt="Resultado de uma análise na Minerva: 120 verificações, 6 com indício e a lista do que foi encontrado"><img data-l="en" src="img/minerva-analise.webp" width="1100" height="881" loading="lazy" alt="Result of an analysis in Minerva: 120 checks, 6 flagged for review and the list of findings">
 <figcaption><span data-l="pt">Resultado de uma análise, tela feita em equipe. Empresas e licitações fictícias.</span><span data-l="en" lang="en">Result of an analysis, a screen built by the team. In Portuguese, with fictional companies and tenders.</span></figcaption></figure></article>
 <p class="nota" data-l="pt">O código do CeupaApp e o da Minerva são privados. Posso mostrar como funcionam em uma conversa.</p><p class="nota" data-l="en" lang="en">The CeupaApp and Minerva code is private. I’m happy to walk through how they work in a call.</p></div></section>
